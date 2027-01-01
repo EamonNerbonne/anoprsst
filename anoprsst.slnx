@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="dotnet1.psess" />
+    <File Path="README.md" />
+    <File Path="results-1.1-net472.txt" />
+    <File Path="results-1.1-netcore2.2.txt" />
+    <File Path="src/.editorconfig" />
+  </Folder>
+  <Folder Name="/Solution Items/old results/">
+    <File Path="old results/results-0.1-netcore2.1.txt" />
+    <File Path="old results/results-1.0-netcore2.2.txt" />
+  </Folder>
+  <Project Path="src/Anoprsst/Anoprsst.csproj" />
+  <Project Path="src/AnoprsstBench/AnoprsstBench.csproj" />
+  <Project Path="src/AnoprsstBenchmarkDotNet/AnoprsstBenchmarkDotNet.csproj" />
+  <Properties Name="Performance">
+    <Property Name="HasPerformanceSessions" Value="true" />
+  </Properties>
+</Solution>
