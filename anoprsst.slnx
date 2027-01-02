@@ -1,6 +1,6 @@
 <Solution>
   <Folder Name="/Solution Items/">
-    <File Path="dotnet1.psess" />
+    <File Path="PLAN.md" />
     <File Path="README.md" />
     <File Path="results-1.1-net472.txt" />
     <File Path="results-1.1-netcore2.2.txt" />
